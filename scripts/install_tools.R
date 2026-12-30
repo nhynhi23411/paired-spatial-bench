@@ -1,0 +1,16 @@
+# Cai cong cu so sanh vao thu vien R cua nguoi dung
+lib <- Sys.getenv("R_LIBS_USER"); .libPaths(c(lib, .libPaths()))
+options(repos = c(CRAN = "https://cloud.r-project.org"), timeout = 1800, pkgType = "binary")
+if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager", lib = lib, quiet = TRUE)
+BiocManager::install(c("spicyR", "spatialFDA", "smoppix"), lib = lib, update = FALSE, ask = FALSE, quiet = TRUE)
+for (p in c("spicyR", "spatialFDA", "smoppix"))
+  cat(p, if (requireNamespace(p, quietly = TRUE)) as.character(packageVersion(p)) else "KHONG CAI DUOC", "\n")
+print(BiocManager::available("(?i)panoramic|spaceanova"))
+# PANORAMIC (Bioconductor) va SpaceANOVA (GitHub cua tac gia)
+if (!requireNamespace("panoramic", quietly = TRUE)) BiocManager::install("panoramic", lib = lib, update = FALSE, ask = FALSE, quiet = TRUE)
+if (!requireNamespace("remotes", quietly = TRUE)) install.packages("remotes", lib = lib, quiet = TRUE)
+if (!requireNamespace("SpaceANOVA", quietly = TRUE)) try(remotes::install_github("sealx017/SpaceANOVA", lib = lib, upgrade = "never", quiet = TRUE))
+for (p in c("spicyR", "spatialFDA", "smoppix", "panoramic", "SpaceANOVA"))
+  cat(p, if (requireNamespace(p, quietly = TRUE)) as.character(packageVersion(p)) else "KHONG CAI DUOC", "\n")
+for (p in c("spicyR", "panoramic", "SpaceANOVA", "spatialFDA", "smoppix"))
+  if (requireNamespace(p, quietly = TRUE)) { cat("==", p, "\n"); ex <- getNamespaceExports(p); for (f in head(sort(ex), 30)) { o <- get(f, asNamespace(p)); if (is.function(o)) cat(" ", f, "(", paste(names(formals(o)), collapse = ", "), ")\n") } }
