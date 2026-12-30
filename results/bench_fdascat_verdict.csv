@@ -1,0 +1,3 @@
+tool,mode,base,controlled_null,failed_null,excl_08,excl_06,excl_04,positive_control,sensitive
+spatialFDA,Gcross_scat,0.080,2/15,nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_m4 abund_a2 abund_a4 labelerr_10 cluster gradient,0.150,0.472,0.680,True,khong dat
+spatialFDA,Lcross_scat,0.075,3/15,nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_a2 abund_a4 labelerr_05 labelerr_10 gradient,0.310,0.591,0.812,True,dat

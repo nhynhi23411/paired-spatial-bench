@@ -1,0 +1,15 @@
+tool,mode,base,controlled_null,failed_null,excl_08,excl_06,excl_04,positive_control,sensitive
+SpaceANOVA,homogeneous,0.030,7/15,nest_r085 nest_r070 nest_n18 nest_n24 abund_m2 abund_m4 abund_a2 abund_a4,0.055,0.030,0.090,False,khong dat
+panoramic,csr,0.855,0/15,base nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_m4 abund_a2 abund_a4 labelerr_05 labelerr_10 cluster gradient,0.825,0.855,0.985,True,khong xet
+panoramic,csr_patient_sample,0.050,6/15,nest_r085 nest_r070 nest_n18 nest_n24 abund_m2 abund_m4 abund_a2 abund_a4 labelerr_10,0.085,0.280,0.490,True,khong dat
+panoramic,global,0.855,0/15,base nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_m4 abund_a2 abund_a4 labelerr_05 labelerr_10 cluster gradient,0.815,0.870,0.980,True,khong xet
+simple,inf_ratio,0.075,11/15,nest_r070 nest_n24 abund_a2 abund_a4,0.210,0.550,0.905,True,dat
+simple,mean_adj,0.070,12/15,nest_r070 abund_m2 abund_m4,0.205,0.585,0.920,True,dat
+simple,mean_raw,0.040,5/15,nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_m4 abund_a2 abund_a4,0.070,0.225,0.550,True,khong dat
+simple,min_dist,0.030,5/15,nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_m4 abund_a2 abund_a4,0.130,0.400,0.760,True,khong dat
+simple,rel_mean,0.065,11/15,nest_r070 nest_n24 abund_a2 abund_a4,0.205,0.570,0.920,True,dat
+spatialFDA,Gcross,0.240,0/15,base nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_m4 abund_a2 abund_a4 labelerr_05 labelerr_10 cluster gradient,0.480,0.890,0.990,True,khong xet
+spatialFDA,Lcross,0.195,0/15,base nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_m4 abund_a2 abund_a4 labelerr_05 labelerr_10 cluster gradient,0.485,0.940,0.995,True,khong xet
+spicyR,paired_adjust,0.040,11/15,nest_n18 nest_n24 abund_a2 abund_a4,0.095,0.130,0.300,True,khong dat
+spicyR,paired_default,0.045,10/15,nest_n18 nest_n24 abund_a2 abund_a4 labelerr_10,0.100,0.155,0.335,True,khong dat
+spicyR,unpaired_default,0.050,12/15,nest_n24 abund_a2 abund_a4,0.080,0.155,0.330,True,khong dat

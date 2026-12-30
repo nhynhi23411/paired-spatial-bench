@@ -1,7 +1,7 @@
 # paired-spatial-bench
 
 Simulation benchmark of tumour-immune exposure metrics and published tools in paired tissue designs.
-Work in progress; no results are released yet.
+Work in progress. Simulation outputs are in `results/` (see `results/README.md`).
 
 ## Contents
 - `scripts/bench_sim.py`: scenario generator

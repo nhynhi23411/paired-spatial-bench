@@ -1,0 +1,7 @@
+tool,mode,base,controlled_null,failed_null,excl_08,excl_06,excl_04,positive_control,sensitive
+SpaceANOVA,homogeneous,0.025,9/15,nest_r085 nest_r070 nest_n18 nest_n24 abund_a2 abund_a4,0.130,0.455,0.920,True,dat
+simple,inf_ratio,0.075,11/15,nest_r070 nest_n24 abund_a2 abund_a4,0.210,0.550,0.905,True,dat
+simple,mean_adj,0.070,12/15,nest_r070 abund_m2 abund_m4,0.205,0.585,0.920,True,dat
+simple,mean_raw,0.040,5/15,nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_m4 abund_a2 abund_a4,0.070,0.225,0.550,True,khong dat
+simple,min_dist,0.030,5/15,nest_r085 nest_r070 nest_n18 nest_n24 density_08 density_06 abund_m2 abund_m4 abund_a2 abund_a4,0.130,0.400,0.760,True,khong dat
+simple,rel_mean,0.065,11/15,nest_r070 nest_n24 abund_a2 abund_a4,0.205,0.570,0.920,True,dat
